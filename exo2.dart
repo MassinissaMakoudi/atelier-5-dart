@@ -1,0 +1,13 @@
+import 'dart:io';
+
+void main() {
+  print("Entrez votre âge :");
+  String? input = stdin.readLineSync();  
+
+  try {
+    int age = int.parse(input!);       
+    print("Vous avez $age ans.");
+  } on FormatException catch (e) {        
+    print("Format invalide");
+  }
+}
