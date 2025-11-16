@@ -5,9 +5,15 @@ void main() {
   String? input = stdin.readLineSync();  
 
   try {
-    int age = int.parse(input!);       
+    int age = int.parse(input!);          
     print("Vous avez $age ans.");
-  } on FormatException catch (e) {        
+  } 
+  
+  on FormatException catch (e) {        
     print("Format invalide");
+  } 
+  
+  finally {
+    print("Fin d'opération");            
   }
 }
