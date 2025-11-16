@@ -6,7 +6,7 @@ void verifierMotdepasse(String mp) {
 
 void main() {
   try {
-    verifierMotdepasse("1234");    // test volontairement trop court
+    verifierMotdepasse("1234");   
     print("Mot de passe accepté.");
   } catch (e) {
     print("Erreur : $e");
